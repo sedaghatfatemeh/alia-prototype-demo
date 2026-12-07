@@ -1,19 +1,11 @@
-# Alia customer demo
+# Alia reference reconstruction
 
-Persian, right-to-left responsive prototype with a corporate-first homepage and independent shop and academy pages.
+Static Persian RTL interactive prototype explicitly requested from the supplied image `1000034289 (1).png`. This reference supersedes the earlier open-ended corporate-only layout for this version. Desktop reproduces the header, hero, four services, projects with red inquiry panel, manufactured products, parts store, academy, sample feedback, red contact band and dark footer. Mobile reproduces the compact header/search, two-column services, horizontal product/project rows and fixed bottom navigation; the device frame in the reference is not part of the actual website.
 
-- `index.html`: engineering services, project inquiry, PCB assembly inquiry and consultation.
-- `shop.html`: separate component shop presentation with local search and category filters.
-- `academy.html`: independent learning presentation with sample course outlines.
+The reference PNG is unchanged and used as a CSS/SVG image source for the illustration portions of the cards. Layout, text, controls and interaction are actual HTML/CSS/JavaScript, not a flattened screenshot. Vazirmatn is bundled locally with its SIL Open Font License. No dependencies or build are required.
 
-Open `index.html` directly or serve this directory using any static server. GitHub Pages serves the root of the main branch; `.nojekyll` is retained.
+Search, menu, carousel controls, item details, categories, local demo cart, inquiry validation/preview/edit and FAQ dialogs are interactive. Inquiry, identity and checkout are explicitly simulated. No data, files or messages are transmitted. No payment is made. Reference project/testimonial/product content is illustrative rather than evidence of real work, inventory, price or course publication.
 
-Forms validate locally and show an editable preview. No request is sent or stored; selected attachment contents are neither read nor uploaded. Products, course outlines and illustrations are demo content. No real purchase, enrollment, price, lead time or company portfolio is claimed. This is a static design prototype, not an installed WordPress theme.
+This is a design prototype for a future WordPress implementation, not a WordPress theme. Existing Hamrah GPS surfaces are unrelated and unchanged.
 
-The December 7 redesign uses the original Alia logo supplied by the user, a burgundy accent (`#a20d24`), white/neutral surfaces, compact service columns and collaboration rows instead of large decorative cards. Vazirmatn variable font is bundled locally with its SIL Open Font License in `assets/OFL.txt`; no font CDN is required.
-
-Logo source: https://aliaelectronics.com/wp-content/uploads/2025/08/dddee.png . The conceptual assembly image is reused from the original prototype (`81af912`); it is labeled as illustrative and is not a photograph of the company's production line.
-
-All three pages were checked at 1440px, 390px and 360px widths. Fourteen browser checks passed, covering layout overflow, bundled font, original logo, compact hero, inquiry preview/edit, distinct project and assembly fields, mobile menu, shop filters, empty results and academy dialogs; no JavaScript runtime exceptions were recorded. HTTPS assets were blocked during the final browser run to verify the locally bundled assets remain usable without external services.
-
-The previous prototype remains available in Git history.
+Validation: `node reference-checks.mjs` verifies 1440/390/360 px RTL layouts, local font loading, menu, mobile carousel, request preview/edit, demo cart quantities, search and course details. Nine checks passed without runtime exceptions.
